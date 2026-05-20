@@ -75,4 +75,4 @@ Deseja organizar agora? (s/n): s
 ```
 
 ---
-Feito com ❤️ por [Seu Nome](https://github.com/seu-usuario)
+Feito com ❤️ por Rafael Costa Cruz(https://github.com/seu-usuario)
